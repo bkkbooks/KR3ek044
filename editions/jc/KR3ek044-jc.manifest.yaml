@@ -1,0 +1,113 @@
+canonical_identifier: bkk:krp/KR3ek044/jc/v1
+canonical_location: https://kanripo.org/bkk/KR3ek044/jc/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 癧科全書
+  identifiers:
+    krp: KR3ek044
+  tags:
+    kr-categories: KR3ek
+  source:
+    repository: tls-texts
+    path: data/tls/KR3ek044.xml
+  edition:
+    short: jc
+assets:
+  parts:
+  - {seq: 0, filename: KR3ek044_000-jc.yaml, hash: 'sha256:5b98111d42a10c7933f492a6e9ad551b97ef63152936982bc0e69b328a6c102a'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR3ek044_000-jc.markers.yaml, hash: 'sha256:17712d1b7dde6889168cb677988ea9faee064bbb9c15683ee3ebadb97c81ba86'}
+table_of_contents:
+- ref:
+    seq: 0
+    marker_id: KR3ek044_jc_000-d2.h1s1
+    span:
+    - front
+    - 0
+    - 654
+  label: 侯序
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR3ek044_jc_000-d3.h1s1
+    span:
+    - front
+    - 654
+    - 1146
+  label: 張序
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR3ek044_jc_000-d4.h1s1
+    span:
+    - front
+    - 1146
+    - 1964
+  label: 自序
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR3ek044_jc_000-d5.h1s1
+    span:
+    - body
+    - 0
+    - 1437
+  label: 辨癧症之原理
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR3ek044_jc_000-d6.h1s1
+    span:
+    - body
+    - 1437
+    - 5223
+  label: 辨癧症之證治
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR3ek044_jc_000-d7.h1s1
+    span:
+    - body
+    - 5223
+    - 5421
+  label: 點癧之藥方
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR3ek044_jc_000-d8.h1s1
+    span:
+    - body
+    - 5421
+    - 6203
+  label: 點藥之用法
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR3ek044_jc_000-d9.h1s1
+    span:
+    - body
+    - 6203
+    - 6385
+  label: 癧家之忌食
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR3ek044_jc_000-d10.h1s1
+    span:
+    - body
+    - 6385
+    - 6782
+  label: 癧家之宜食
+  type: section
+  level: 1
+hash: sha256:22112fdc2d939fa7bdceb5bfc0cab7e27c39233ddb429fa2cd25aa3c2a5375fe
