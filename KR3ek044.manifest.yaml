@@ -2,7 +2,7 @@ canonical_identifier: bkk:krp/KR3ek044/v1
 canonical_location: https://kanripo.org/bkk/KR3ek044/v1
 canonical_set:
   identifier: bkk:charset/cjk-v1
-  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+  hash: sha256:37995e65f5e6cdc8cfbc980fea50ec86663e3e7de950809f7e37f003754b3227
 metadata:
   title: 癧科全書
   identifiers:
@@ -16,9 +16,9 @@ metadata:
     short: bkk
 assets:
   parts:
-  - {seq: 0, filename: KR3ek044_000.yaml, hash: 'sha256:5b98111d42a10c7933f492a6e9ad551b97ef63152936982bc0e69b328a6c102a'}
+  - {seq: 0, filename: KR3ek044_000.yaml, hash: 'sha256:484f100835da32233f1e96ce3f2a0a4bd4ac323f0352e415dccc56bda62c27e7'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR3ek044_000.markers.yaml, hash: 'sha256:43b34e29cb2e8b18e1ba41e638572da8a1c476c5c8b05c50f3b0f93b41e1314a'}
+  - {seq: 0, role: markers, filename: assets/KR3ek044_000.markers.yaml, hash: 'sha256:dcc5e61570309b69624fa4d7387f1615221953211042ad9571a4dc739d25e5b2'}
 table_of_contents:
 - ref:
     seq: 0
@@ -110,4 +110,7 @@ table_of_contents:
   label: 癧家之宜食
   type: section
   level: 1
-hash: sha256:c1c1c91adbf5ef4620dfb1a1318cde3a18507f4db075f8a037470ef649f0d018
+hash: sha256:974c6536016f1d7e22adfaf98c43999eb959ea8e3c3461646d592d7783591f72
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
