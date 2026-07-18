@@ -18,7 +18,7 @@ assets:
   parts:
   - {seq: 0, filename: KR3ek044_000.yaml, hash: 'sha256:484f100835da32233f1e96ce3f2a0a4bd4ac323f0352e415dccc56bda62c27e7'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR3ek044_000.markers.yaml, hash: 'sha256:dcc5e61570309b69624fa4d7387f1615221953211042ad9571a4dc739d25e5b2'}
+  - {seq: 0, role: markers, filename: assets/KR3ek044_000.markers.yaml, hash: 'sha256:fbbbd20fb2a04e933ec3f846c6674833d6290b6817fb79d24b8496d4874d1830'}
 table_of_contents:
 - ref:
     seq: 0
@@ -110,7 +110,7 @@ table_of_contents:
   label: 癧家之宜食
   type: section
   level: 1
-hash: sha256:974c6536016f1d7e22adfaf98c43999eb959ea8e3c3461646d592d7783591f72
+hash: sha256:cb900cb40df98b0201636919acd4e09190aaceff895bccbd1b06f099e5eb674f
 mappings:
 - canonical_identifier: bkk:mapping/variant-fold-v1
   hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
